@@ -1,0 +1,33 @@
+body {
+    background-color: #f4f7f6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border-radius: 12px;
+    border: none;
+}
+
+.card-header {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    padding: 1rem;
+}
+
+textarea {
+    resize: none;
+    font-size: 1.1rem;
+}
+
+.list-group-item {
+    border: none;
+    background-color: #f8f9fa;
+    margin-bottom: 5px;
+    border-radius: 8px !important;
+}
+
+/* Smooth fade-in for results */
+#resultBox,
+#errorBox {
+    transition: opacity 0.3s ease-in-out;
+}
